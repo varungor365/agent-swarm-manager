@@ -1,7 +1,9 @@
 import argparse
 import sys
+
 from rich.console import Console
 from rich.table import Table
+
 from swarm_manager.manager import SwarmManager
 
 console = Console()

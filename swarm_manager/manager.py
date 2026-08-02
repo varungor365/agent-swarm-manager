@@ -1,14 +1,16 @@
+from __future__ import annotations
+
 import docker
-from typing import List, Dict
+
 
 class SwarmManager:
     def __init__(self):
         try:
             self.client = docker.from_env()
-        except Exception as e:
+        except Exception as e:  # noqa: BLE001
             raise RuntimeError(f"Could not connect to Docker daemon: {e}")
 
-    def spawn_agent(self, image: str, name: str, command: str = None) -> str:
+    def spawn_agent(self, image: str, name: str, command: str | None = None) -> str:
         """Spawn a new agent container."""
         try:
             container = self.client.containers.run(
@@ -22,7 +24,7 @@ class SwarmManager:
         except docker.errors.APIError as e:
             raise RuntimeError(f"Failed to spawn agent {name}: {e}")
 
-    def list_agents(self) -> List[Dict[str, str]]:
+    def list_agents(self) -> list[dict[str, str]]:
         """List all running agents."""
         containers = self.client.containers.list(filters={"label": "type=ai-agent-swarm"}, all=True)
         return [
@@ -44,7 +46,7 @@ class SwarmManager:
             return True
         except docker.errors.NotFound:
             return False
-        except Exception as e:
+        except Exception as e:  # noqa: BLE001
             raise RuntimeError(f"Failed to kill agent {name}: {e}")
 
     def nuke(self):

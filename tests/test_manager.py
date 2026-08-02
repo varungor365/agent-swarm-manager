@@ -1,6 +1,7 @@
-import pytest
-from unittest.mock import patch, MagicMock
+from unittest.mock import MagicMock, patch
+
 from swarm_manager.manager import SwarmManager
+
 
 @patch("swarm_manager.manager.docker.from_env")
 def test_swarm_manager_list(mock_docker):
