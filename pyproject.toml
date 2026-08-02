@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-swarm-manager"
+version = "1.0.0"
+description = "🐝 Lightweight CLI for spawning and managing fleets of Dockerized AI coding agents."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Varun Ruhella" }]
+keywords = ["ai", "agents", "docker", "swarm", "orchestration"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+]
+requires-python = ">=3.9"
+dependencies = [
+    "docker>=6.1.0",
+    "rich>=13.0.0",
+    "pydantic>=2.0.0"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "black>=23.0",
+    "ruff>=0.1.0",
+]
+
+[project.scripts]
+swarm = "swarm_manager.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/varungor365/agent-swarm-manager"
+Repository = "https://github.com/varungor365/agent-swarm-manager"

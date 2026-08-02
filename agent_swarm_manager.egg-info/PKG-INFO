@@ -1,0 +1,97 @@
+Metadata-Version: 2.4
+Name: agent-swarm-manager
+Version: 1.0.0
+Summary: 🐝 Lightweight CLI for spawning and managing fleets of Dockerized AI coding agents.
+Author: Varun Ruhella
+License: MIT
+Project-URL: Homepage, https://github.com/varungor365/agent-swarm-manager
+Project-URL: Repository, https://github.com/varungor365/agent-swarm-manager
+Keywords: ai,agents,docker,swarm,orchestration
+Classifier: Development Status :: 5 - Production/Stable
+Classifier: Environment :: Console
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: docker>=6.1.0
+Requires-Dist: rich>=13.0.0
+Requires-Dist: pydantic>=2.0.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
+Requires-Dist: pytest-cov>=4.0; extra == "dev"
+Requires-Dist: black>=23.0; extra == "dev"
+Requires-Dist: ruff>=0.1.0; extra == "dev"
+Dynamic: license-file
+
+<div align="center">
+
+# 🐝 agent-swarm-manager
+
+**Lightweight CLI for spawning and managing fleets of Dockerized AI coding agents.**
+
+[![PyPI version](https://badge.fury.io/py/agent-swarm-manager.svg)](https://badge.fury.io/py/agent-swarm-manager)
+[![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+<br/>
+
+</div>
+
+---
+
+## ✨ Why this exists
+
+As Autonomous AI software engineers become more prevalent, managing them locally gets tricky. `agent-swarm-manager` gives you a dead-simple CLI to spawn sandboxed docker containers for your agents, monitor them, and nuke them when things go wrong.
+
+### Features
+- 🚀 **Fast Spawning:** Launch Dockerized agents in milliseconds.
+- 📊 **Beautiful Dashboard:** Built-in `rich` table for real-time monitoring.
+- 💣 **Nuke Command:** Instantly kill all agents if they start hallucinating or eating up RAM.
+
+---
+
+## 🚀 Quickstart
+
+### Install
+```bash
+pip install agent-swarm-manager
+```
+
+*Note: Requires Docker daemon to be running.*
+
+### Commands
+
+**Spawn an Agent**
+```bash
+swarm spawn "ubuntu:latest" "agent-007" --cmd "sleep infinity"
+```
+
+**List Swarm**
+```bash
+swarm list
+```
+
+**Kill an Agent**
+```bash
+swarm kill "agent-007"
+```
+
+**Nuke the Swarm (Kill All)**
+```bash
+swarm nuke
+```
+
+---
+
+## 🤖 AI Agent Context
+
+See [CLAUDE.md](CLAUDE.md) for contribution guidelines.
+
+---
+
+## 📄 License
+
+MIT © Varun Ruhella. See [LICENSE](LICENSE) for details.

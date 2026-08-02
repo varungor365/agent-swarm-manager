@@ -1,0 +1,13 @@
+LICENSE
+README.md
+pyproject.toml
+agent_swarm_manager.egg-info/PKG-INFO
+agent_swarm_manager.egg-info/SOURCES.txt
+agent_swarm_manager.egg-info/dependency_links.txt
+agent_swarm_manager.egg-info/entry_points.txt
+agent_swarm_manager.egg-info/requires.txt
+agent_swarm_manager.egg-info/top_level.txt
+swarm_manager/__init__.py
+swarm_manager/cli.py
+swarm_manager/manager.py
+tests/test_manager.py
