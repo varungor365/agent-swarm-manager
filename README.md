@@ -67,3 +67,11 @@ See [CLAUDE.md](CLAUDE.md) for contribution guidelines.
 ## 📄 License
 
 MIT © Varun Ruhella. See [LICENSE](LICENSE) for details.
+
+## Who this is for
+
+Agent Swarm Manager is for developers experimenting with multiple Dockerized AI coding agents and repeatable orchestration workflows. Treat agent-generated changes as untrusted until reviewed, and isolate execution environments appropriately.
+
+## Why star this repository
+
+Star this project if multi-agent coding workflows, Docker orchestration, or AI developer infrastructure is part of your research.
